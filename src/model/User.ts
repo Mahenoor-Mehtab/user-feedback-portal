@@ -25,7 +25,7 @@ export interface User extends Document {
     verifyCode: string;
     verifyCodeExpiry:Date;
     isVerified: boolean
-    isAccedtingMessage: boolean;
+    isAcceptingMessage: boolean;
     messages: Message[]
 }
 
@@ -59,7 +59,7 @@ const UserSchema : Schema<User>= new Schema({
         default:false
 
      },
-     isAccedtingMessage:{
+     isAcceptingMessage:{
         type:Boolean,
         default:true
      },
